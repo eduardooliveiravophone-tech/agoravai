@@ -1,0 +1,2 @@
+GRANT EXECUTE ON FUNCTION public.has_role(uuid, public.app_role) TO authenticated, anon;
+INSERT INTO public.user_roles (user_id, role) VALUES ('0e796a31-58d3-47b7-89cc-1388ce1419bb', 'admin') ON CONFLICT (user_id, role) DO NOTHING;
